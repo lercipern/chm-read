@@ -1,0 +1,10 @@
+build/
+dist/
+packaging/downloads/
+packaging/runtime/
+packaging/staging/
+packaging/classes/
+*.class
+chm/*.chm
+data/bookmarks.tsv
+data/.chm-reader-write-*
