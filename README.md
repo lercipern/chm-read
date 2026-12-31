@@ -92,7 +92,7 @@ java --module-path $fx --add-modules javafx.controls,javafx.web `
 ## 实现结构
 
 ```
-jchm-read/
+chm-read/
 ├─ src/main/java/com/zyl/chmreader/
 │  ├─ Launcher.java        普通 main 入口（不继承 Application，方便在 classpath 上启动）
 │  ├─ ChmReaderApp.java    JavaFX 界面、五个标签页、历史、搜索/书签/链接处理
